@@ -1,0 +1,115 @@
+.profile-photo-wrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  overflow: visible !important;
+  animation: none !important;
+  transform: none !important;
+  isolation: isolate;
+  
+}
+
+.profile-photo-circle {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #F0EAF5, #E6EFEA);
+  border: none;
+  box-shadow: none;
+  transition: none;
+}
+
+.profile-photo-image {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%;
+}
+
+.profile-initials {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #E8DFF0, #DCEAE4);
+  color: #542C4A;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(55px, 7vw, 82px);
+  font-weight: 700;
+  letter-spacing: 3px;
+  user-select: none;
+}
+
+/* Change photo button */
+.profile-camera-button {
+  position: absolute;
+  right: -28px;
+  bottom: -5px;
+  width: 49px;
+  height: 49px;
+  border: 3px solid #FAF7F2;
+  border-radius: 50%;
+  background: #542C4A;
+  color: #fff;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  box-shadow: 0 5px 16px rgba(84, 44, 74, 0.25);
+  z-index: 20;
+  transition: background .25s ease, box-shadow .25s ease;
+}
+
+.profile-camera-button:hover {
+  background: #805A76;
+  box-shadow: 0 7px 20px rgba(84, 44, 74, 0.3);
+}
+
+/* Remove photo button */
+.profile-remove-button {
+  position: absolute;
+  top: auto;
+  right: -50px;
+  bottom: 10px;
+  width: 39px;
+  height: 39px;
+  border: 3px solid #FAF7F2;
+  border-radius: 50%;
+  background: #F4E3E8;
+  color: #8B4054;
+  display: grid !important;
+  place-items: center;
+  cursor: pointer;
+  z-index: 999;
+  visibility: visible !important;
+  opacity: 1 !important;
+  box-shadow: 0 5px 15px rgba(84, 44, 74, 0.16);
+  transition: background .25s ease, color .25s ease;
+
+}
+
+
+.profile-remove-button:hover {
+  background: #8B4054;
+  color: #fff;
+}
+
+@media (max-width: 650px) {
+  .profile-camera-button {
+    width: 43px;
+    height: 43px;
+    right: -18px;
+  }
+
+  .profile-remove-button {
+    width: 36px;
+    height: 36px;
+    right: 30px;
+  }
+}

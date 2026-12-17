@@ -1,0 +1,85 @@
+.student-layout {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  background: #FAF7F2;
+}
+
+.student-layout-content {
+  width: calc(100% - 280px);
+  min-width: 0;
+  min-height: 100vh;
+  margin-left: 280px;
+
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.student-layout-main {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.student-layout-content .footer {
+  width: 100%;
+  flex-shrink: 0;
+  margin-top: 0;
+  box-sizing: border-box;
+}
+
+@media (max-width: 900px) {
+  .student-layout-content {
+    width: calc(100% - 245px);
+    margin-left: 245px;
+  }
+}
+/* =================================
+   STUDENT COMMON LAYOUT
+================================= */
+
+.student-layout {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  background: #FAF7F2;
+}
+
+.student-layout-content {
+  width: calc(100% - 280px);
+  min-width: 0;
+  min-height: 100vh;
+  margin-left: 280px;
+
+  display: flex;
+  flex-direction: column;
+
+  box-sizing: border-box;
+}
+
+.student-layout-main {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+/* Footer Alignment */
+
+.student-layout-content .footer {
+  width: 100%;
+  flex-shrink: 0;
+  margin-top: 0;
+  box-sizing: border-box;
+}
+
+/* Responsive Layout */
+
+@media (max-width: 900px) {
+  .student-layout-content {
+    width: calc(100% - 245px);
+    margin-left: 245px;
+  }
+}

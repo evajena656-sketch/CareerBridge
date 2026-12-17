@@ -1,0 +1,8 @@
+node_modules/
+**/target/
+backend-extra/
+backend-old/
+desktop.ini
+backend/uploads/*
+.env
+.env.*
